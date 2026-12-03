@@ -13,6 +13,7 @@ import Image from "next/image";
 import { preWeddingPhotos } from "@/data/pre-wedding-photos";
 import { weddingAlbums } from "@/data/wedding-photos";
 import { FULL_ALBUM_URL } from "@/data/site";
+import SectionHeader from "./SectionHeader";
 
 /** Fired by other sections (e.g. the recap) to jump to an album by its title. */
 export const OPEN_ALBUM_EVENT = "gallery:open-album";
@@ -115,8 +116,8 @@ const GallerySection = () => {
   const tabClass = (active: boolean) =>
     `px-4 py-2 rounded-full font-inter font-semibold text-sm md:text-base transition-all duration-300 whitespace-nowrap ${
       active
-        ? "bg-gradient-to-r from-rose-400 to-pink-400 text-white shadow-lg"
-        : "bg-white text-gray-600 hover:text-rose-500 border border-rose-100"
+        ? "bg-rose-500 text-white shadow-sm"
+        : "bg-stone-100 text-stone-600 hover:bg-rose-50 hover:text-rose-600"
     }`;
 
   return (
@@ -125,24 +126,16 @@ const GallerySection = () => {
       className="py-20 md:py-28 relative overflow-hidden bg-white"
     >
       <div className="container mx-auto px-4">
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
-          transition={{ duration: 0.8 }}
-          className="text-center mb-10"
-        >
-          <h2 className="font-playfair text-5xl md:text-6xl font-bold text-gray-800 mb-6">
-            {t("gallery.title")}
-          </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-rose-400 to-pink-400 mx-auto mb-6" />
-          <p className="font-inter text-lg text-gray-600 max-w-2xl mx-auto">
-            {t("gallery.description")}
-          </p>
-        </motion.div>
+        <SectionHeader
+          eyebrow="Gallery"
+          title={t("gallery.title")}
+          description={t("gallery.description")}
+          inView={inView}
+        />
 
         {/* Album tabs */}
         {albums.length > 1 && (
-          <div className="flex gap-2 overflow-x-auto pb-2 mb-6 justify-start md:justify-center">
+          <div className="hide-scrollbar mx-auto mb-6 flex max-w-5xl gap-2 overflow-x-auto pb-2 md:flex-wrap md:justify-center md:overflow-visible">
             {albums.map((a) => (
               <button
                 key={a.key}
@@ -158,15 +151,13 @@ const GallerySection = () => {
 
         {/* View toggle */}
         <div className="flex justify-center mb-8">
-          <div className="bg-white rounded-lg p-2 shadow-lg border border-rose-100 flex gap-3 md:w-96 w-full">
+          <div className="inline-flex rounded-full bg-stone-100 p-1">
             {(["carousel", "grid"] as const).map((mode) => (
               <button
                 key={mode}
                 onClick={() => setViewMode(mode)}
-                className={`px-6 py-3 rounded-lg font-inter font-semibold transition-all duration-300 w-full ${
-                  viewMode === mode
-                    ? "bg-gradient-to-r from-rose-400 to-pink-400 text-white shadow-lg"
-                    : "text-gray-600 hover:text-rose-500"
+                className={`font-inter rounded-full px-6 py-2 text-sm font-semibold transition ${
+                  viewMode === mode ? "bg-white text-rose-600 shadow-sm" : "text-stone-500 hover:text-rose-500"
                 }`}
               >
                 {t(`gallery.${mode}`)}
@@ -186,11 +177,11 @@ const GallerySection = () => {
               autoplay={{ delay: 4000, disableOnInteraction: false }}
               effect="coverflow"
               coverflowEffect={{
-                rotate: 30,
+                rotate: 0,
                 stretch: 0,
-                depth: 100,
+                depth: 140,
                 modifier: 1,
-                slideShadows: true,
+                slideShadows: false,
               }}
               pagination={{ clickable: true, dynamicBullets: true }}
               breakpoints={{
@@ -205,7 +196,7 @@ const GallerySection = () => {
                     className="group block w-full text-left"
                     onClick={() => setSelectedIndex(index)}
                   >
-                    <div className="relative bg-white md:rounded-3xl shadow-xl overflow-hidden border border-rose-100">
+                    <div className="relative overflow-hidden rounded-3xl bg-white shadow-lg shadow-rose-900/10">
                       <div className="relative h-[480px] md:h-[550px] overflow-hidden">
                         <Image
                           src={item.src}
@@ -226,7 +217,7 @@ const GallerySection = () => {
                         )}
                       </div>
                       {item.caption && (
-                        <h3 className="py-2 px-3 text-center font-inter font-semibold text-gray-800">
+                        <h3 className="px-4 py-3 text-center font-inter font-semibold text-stone-700">
                           {item.caption}
                         </h3>
                       )}
@@ -247,7 +238,7 @@ const GallerySection = () => {
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 0.4, delay: (index % PAGE_SIZE) * 0.03 }}
                     onClick={() => setSelectedIndex(index)}
-                    className={`group relative bg-white rounded-2xl shadow-lg overflow-hidden border border-rose-100 min-h-[220px] md:min-h-[250px] ${
+                    className={`group relative min-h-[220px] overflow-hidden rounded-2xl bg-rose-50 md:min-h-[250px] ${
                       item.isFeature ? "col-span-2 row-span-2" : ""
                     }`}
                   >
@@ -278,7 +269,7 @@ const GallerySection = () => {
                 <div className="text-center mt-8">
                   <button
                     onClick={() => setVisible((v) => v + PAGE_SIZE)}
-                    className="px-8 py-3 rounded-full border-2 border-rose-300 text-rose-600 bg-white font-inter font-semibold hover:bg-rose-50 transition-colors"
+                    className="font-inter rounded-full border border-rose-200 bg-white px-8 py-3 font-semibold text-rose-600 transition hover:bg-rose-50"
                   >
                     {t("gallery.loadMore")} ({items.length - visible})
                   </button>
@@ -294,18 +285,18 @@ const GallerySection = () => {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-center mt-16"
         >
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl shadow-xl p-8 max-w-2xl mx-auto border border-rose-100">
-            <h3 className="font-playfair text-2xl md:text-3xl font-bold text-gray-800 mb-4">
+          <div className="mx-auto max-w-2xl rounded-3xl bg-rose-50/70 px-6 py-10 md:px-12">
+            <h3 className="font-playfair mb-3 text-2xl font-bold text-stone-800 md:text-3xl">
               {t("gallery.capturedMemories")}
             </h3>
-            <p className="font-inter text-lg text-gray-600 mb-6">
+            <p className="font-inter mb-6 text-base leading-relaxed text-stone-600 md:text-lg">
               {t("gallery.memoriesDesc")}
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
               {viewMode !== "grid" && (
                 <button
                   onClick={() => setViewMode("grid")}
-                  className="bg-gradient-to-r from-rose-400 to-pink-400 text-white px-6 py-3 rounded-full font-inter font-semibold hover:shadow-lg transition-all duration-300"
+                  className="font-inter rounded-full bg-rose-500 px-6 py-3 font-semibold text-white shadow-lg shadow-rose-500/20 transition hover:bg-rose-600"
                 >
                   {t("gallery.viewFull")}
                 </button>
@@ -315,9 +306,9 @@ const GallerySection = () => {
                   href={FULL_ALBUM_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-6 py-3 rounded-full border-2 border-rose-300 text-rose-600 bg-white font-inter font-semibold hover:bg-rose-50 transition-colors"
+                  className="font-inter rounded-full border border-rose-200 bg-white px-6 py-3 font-semibold text-rose-600 transition hover:bg-rose-50"
                 >
-                  📂 {t("gallery.allPhotosDrive")}
+                  {t("gallery.allPhotosDrive")} ↗
                 </a>
               )}
             </div>

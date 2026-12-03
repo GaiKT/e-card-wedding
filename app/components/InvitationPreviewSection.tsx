@@ -1,123 +1,88 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { AnimatePresence, motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { useState } from "react";
 import Image from "next/image";
 import { useLanguage } from "../contexts/LanguageContext";
+import SectionHeader from "./SectionHeader";
 
+const SIDES = ["front", "back"] as const;
+type Side = (typeof SIDES)[number];
+
+/** Keepsake invitation on the silk backdrop, with the couple beside it. */
 const InvitationPreviewSection = () => {
   const { t } = useLanguage();
-  const [ref, inView] = useInView({
-    threshold: 0.2,
-    triggerOnce: true,
-  });
-
-  const [activeCard, setActiveCard] = useState<"front" | "back">("front");
+  const [ref, inView] = useInView({ threshold: 0.15, triggerOnce: true });
+  const [side, setSide] = useState<Side>("front");
 
   return (
-    <section
-      ref={ref}
-      className="py-20 md:py-28 relative overflow-hidden"
-    >
-      {/* Bottom Left Pre-wedding Image */}
-      <div
-        className="absolute bottom-0 left-[-100px] h-[720px] w-[720px] lg:z-30 max-md:hidden"
-        style={{
-          backgroundImage: `url('/pre-wedding-no-bg/wedding-without-bg2.webp')`,
-          backgroundSize: "contain",
-          backgroundRepeat: "no-repeat",
-          backgroundPosition: "center",
-        }}
-      />
+    <section ref={ref} className="relative overflow-hidden pt-20 md:pt-28">
+      <div className="container mx-auto px-4">
+        <SectionHeader
+          eyebrow="Keepsake"
+          title={t("invitation.title")}
+          description={t("invitation.description")}
+          inView={inView}
+        />
 
-      <div className="container mx-auto px-4 relative z-10">
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
-          transition={{ duration: 0.8 }}
-          className="text-center mb-16"
-        >
-          <h2 className="font-playfair text-5xl md:text-6xl font-bold text-gray-800 mb-6">
-            {t("invitation.title")}
-          </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-rose-400 to-pink-400 mx-auto mb-6" />
-          <p className="font-inter text-lg text-gray-600 max-w-2xl mx-auto">
-            {t("invitation.description")}
-          </p>
-        </motion.div>
-
-        <div className="max-w-4xl mx-auto">
-          <div className="flex justify-center mb-8">
-            <div className="bg-white rounded-full p-2 shadow-lg">
-              <button
-                onClick={() => setActiveCard("front")}
-                className={`px-6 py-3 rounded-full font-inter font-semibold transition-all duration-300 ${
-                  activeCard === "front"
-                    ? "bg-gradient-to-r from-rose-400 to-pink-400 text-white"
-                    : "text-gray-600 hover:text-rose-500"
-                }`}
-              >
-                Front View
-              </button>
-              <button
-                onClick={() => setActiveCard("back")}
-                className={`px-6 py-3 rounded-full font-inter font-semibold transition-all duration-300 ${
-                  activeCard === "back"
-                    ? "bg-gradient-to-r from-rose-400 to-pink-400 text-white"
-                    : "text-gray-600 hover:text-rose-500"
-                }`}
-              >
-                Back View
-              </button>
-            </div>
-          </div>
-
+        <div className="mx-auto grid max-w-5xl items-end gap-8 md:grid-cols-[1fr_1.1fr]">
+          {/* The couple, standing on the section's bottom edge */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={
-              inView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }
-            }
-            transition={{ duration: 0.8, delay: 0.3 }}
-            className="flex justify-center"
+            initial={{ opacity: 0, y: 40 }}
+            animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
+            transition={{ duration: 0.9, delay: 0.2 }}
+            className="relative order-2 mx-auto hidden aspect-[1360/1800] w-full max-w-[22rem] md:order-1 md:block"
           >
-            <div className="relative">
-              <motion.div
-                key={activeCard}
-                initial={{ rotateY: 90, opacity: 0 }}
-                animate={{ rotateY: 0, opacity: 1 }}
-                exit={{ rotateY: -90, opacity: 0 }}
-                transition={{ duration: 0.6 }}
-                className="relative"
-                style={{ perspective: "1000px" }}
-              >
-                <div className="relative group cursor-pointer">
-                  <motion.div
-                    whileHover={{ scale: 1.05, rotateY: 5 }}
-                    transition={{ duration: 0.3 }}
-                    className="relative shadow-2xl rounded-2xl overflow-hidden h-[500px] md:h-[700px] hover:shadow-2xl hover:shadow-black/30 transition-shadow duration-300"
-                  >
-                    <Image
-                      src={`/wedding-card/wedding-card-${activeCard}.jpg`}
-                      alt={`Wedding invitation card ${activeCard}`}
-                      width={600}
-                      height={800}
-                      className="w-full max-w-lg mx-auto rounded-2xl"
-                      style={{
-                        boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.25)",
-                        filter: "drop-shadow(0 20px 30px rgba(0, 0, 0, 0.1))",
-                        height: "100%",
-                        objectFit: "cover",
-                      }}
-                    />
-
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-2xl" />
-                  </motion.div>
-                </div>
-              </motion.div>
-            </div>
+            <Image
+              src="/cutouts/couple-thai.webp"
+              alt="Gai & Donut"
+              fill
+              sizes="352px"
+              className="object-contain object-bottom drop-shadow-[0_24px_30px_rgba(120,60,40,0.18)]"
+            />
           </motion.div>
 
+          <div className="order-1 pb-20 md:order-2 md:pb-28">
+            <div className="mb-6 flex justify-center">
+              <div className="inline-flex rounded-full bg-white/80 p-1 shadow-sm backdrop-blur">
+                {SIDES.map((s) => (
+                  <button
+                    key={s}
+                    onClick={() => setSide(s)}
+                    className={`font-inter rounded-full px-5 py-2 text-sm font-semibold transition ${
+                      side === s ? "bg-rose-500 text-white shadow" : "text-stone-600 hover:text-rose-500"
+                    }`}
+                  >
+                    {t(`invitation.${s}`)}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div className="mx-auto w-full max-w-sm" style={{ perspective: 1200 }}>
+              <AnimatePresence mode="wait" initial={false}>
+                <motion.div
+                  key={side}
+                  initial={{ rotateY: -90, opacity: 0 }}
+                  animate={{ rotateY: 0, opacity: 1 }}
+                  exit={{ rotateY: 90, opacity: 0 }}
+                  transition={{ duration: 0.35, ease: "easeInOut" }}
+                  className="overflow-hidden rounded-2xl bg-white p-2 shadow-2xl shadow-rose-900/15"
+                >
+                  <div className="relative aspect-[708/960] overflow-hidden rounded-xl">
+                    <Image
+                      src={`/wedding-card/wedding-card-${side}.jpg`}
+                      alt={`${t("invitation.title")} — ${t(`invitation.${side}`)}`}
+                      fill
+                      sizes="(max-width: 640px) 90vw, 384px"
+                      className="object-cover"
+                    />
+                  </div>
+                </motion.div>
+              </AnimatePresence>
+            </div>
+          </div>
         </div>
       </div>
     </section>

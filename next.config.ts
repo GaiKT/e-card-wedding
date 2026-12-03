@@ -54,7 +54,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: '/pre-wedding-no-bg/:path*',
+        source: '/cutouts/:path*',
         headers: [
           {
             key: 'Cache-Control',

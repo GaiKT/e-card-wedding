@@ -107,6 +107,8 @@ const translations = {
     "invitation.title": "Our Invitation Card",
     "invitation.description":
       "The card that brought everyone together — kept here as a memory.",
+    "invitation.front": "Front",
+    "invitation.back": "Back",
 
     // Gallery
     "gallery.title": "Our Gallery",
@@ -132,6 +134,7 @@ const translations = {
     "blessings.search": "Search by name or message",
     "blessings.noResults": "No blessings match your search.",
     "blessings.showMore": "Show more",
+    "blessings.readMore": "Read more",
 
     // Time capsule
     "capsule.title": "Time Capsule",
@@ -246,6 +249,8 @@ const translations = {
     "invitation.title": "การ์ดเชิญงานแต่งงาน",
     "invitation.description":
       "การ์ดใบนี้พาทุกคนมาพบกันในวันสำคัญ เราเก็บไว้ตรงนี้เป็นความทรงจำ",
+    "invitation.front": "ด้านหน้า",
+    "invitation.back": "ด้านหลัง",
 
     // Gallery
     "gallery.title": "ภาพความทรงจำ",
@@ -270,6 +275,7 @@ const translations = {
     "blessings.search": "ค้นหาชื่อหรือข้อความ",
     "blessings.noResults": "ไม่พบคำอวยพรที่ค้นหา",
     "blessings.showMore": "ดูเพิ่ม",
+    "blessings.readMore": "อ่านต่อ",
 
     // Time capsule
     "capsule.title": "ไทม์แคปซูล",
