@@ -1,4 +1,1000 @@
 {
-  "generatedAt": null,
-  "albums": []
+  "generatedAt": "2026-12-03T05:07:40.596Z",
+  "albums": [
+    {
+      "slug": "highlights",
+      "title": "Highlights",
+      "photos": [
+        {
+          "src": "/wedding/highlights/54037372d405.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/highlights/fae6cc3a02e7.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/highlights/cea42b515e54.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/highlights/52ea14ce6e52.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/highlights/9745f72f11fb.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/highlights/a24e9554f36b.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/highlights/b8c4d05e1d59.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/highlights/1acb7bb8896f.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/highlights/42b139f95713.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/highlights/87c3a2e93723.webp",
+          "width": 1600,
+          "height": 1067
+        }
+      ]
+    },
+    {
+      "slug": "87ed588926ea",
+      "title": "ภาพคู่ชุดไทย",
+      "photos": [
+        {
+          "src": "/wedding/87ed588926ea/66a51184e68a.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/99358e605896.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/46a257cf1c9c.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/af38175f1c06.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/2c0d5fa40572.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/d18f5b9965b0.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/7f89a5e8f9bc.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/40ac2f8418e4.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/29e3f34ac16d.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/bca3506b6d58.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/25e63f965aca.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/4fcb2ce54154.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/723124283774.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/b2a236aa4acb.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/84a85a81acba.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/87ed588926ea/3435d7ccdb45.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/20c13b0c6a0d.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/87ed588926ea/0f158aaff76d.webp",
+          "width": 1067,
+          "height": 1600
+        }
+      ]
+    },
+    {
+      "slug": "eba0ca0e37f3",
+      "title": "พิธีสงฆ์",
+      "photos": [
+        {
+          "src": "/wedding/eba0ca0e37f3/39c2635bcab2.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/df108ec23387.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/e07850d8cfae.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/e81e7b6b0c12.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/95e8902dcb89.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/52fc7b890f3d.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/373477085938.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/9c555cd93098.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/905dd7136f64.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/9be1aeaf9844.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/73348cf25665.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/691918e4033c.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/9285153dbd72.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/6d9254188332.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/0f885a361d37.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/39e9ac36a22a.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/6dab28dd156e.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/92ac5bd674f7.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/840be0d47900.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/e7704082ec7a.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/bfaaa4c8f231.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/300a31351e2e.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/7538b44f8ecf.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/6b167f803826.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/a655e2afc851.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/39eb109f212d.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/1eb3ce27b345.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/eba0ca0e37f3/a0d9bb183234.webp",
+          "width": 1600,
+          "height": 1067
+        }
+      ]
+    },
+    {
+      "slug": "7d48d93321d5",
+      "title": "แห่ขันหมาก",
+      "photos": [
+        {
+          "src": "/wedding/7d48d93321d5/992129cd6c5b.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/732f4651acd0.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/4b7ed17c536b.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/21841c2b0e29.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/3ab0039783ea.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/9fcb62941866.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/e9ee09972cae.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/1bdfe067f2a1.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/584c00fa68a6.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/58644e895a93.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/0ead884c9ab0.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/832086b8fc75.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/5e0133284414.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/c2c6c61a8ab6.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/33e86f3c0c50.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/c38a31c47b7f.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/fcfe431777eb.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/d94de2590029.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/7e3a25308b86.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/6b2c252371e6.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/9ac4abc3eb3f.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/96b3674153f6.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/a63c7eb7c585.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/2322296c608a.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/80d3360f0db8.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/7d48d93321d5/0eabb5d49b8c.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/7d48d93321d5/8c8d1f615712.webp",
+          "width": 1067,
+          "height": 1600
+        }
+      ]
+    },
+    {
+      "slug": "0add7a7b4509",
+      "title": "กั้นประตู",
+      "photos": [
+        {
+          "src": "/wedding/0add7a7b4509/3c382e5ccf2b.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0add7a7b4509/3792a685aa18.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0add7a7b4509/20f9d5b07557.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0add7a7b4509/c840fc4e8c1e.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/0add7a7b4509/2de4e34a6536.webp",
+          "width": 1067,
+          "height": 1600
+        }
+      ]
+    },
+    {
+      "slug": "55ec5c84605f",
+      "title": "รับตัวเจ้าสาว",
+      "photos": [
+        {
+          "src": "/wedding/55ec5c84605f/0bdb9201cde5.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/55ec5c84605f/16b8f690b7cf.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/55ec5c84605f/8d3559f91de9.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/55ec5c84605f/eade93a5bf17.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/55ec5c84605f/de7b597dc3ef.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/55ec5c84605f/d8cbd4b069f7.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/55ec5c84605f/d4b67940e796.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/55ec5c84605f/3c6bcf033290.webp",
+          "width": 1067,
+          "height": 1600
+        }
+      ]
+    },
+    {
+      "slug": "96485519e852",
+      "title": "พิธีแต่งงาน",
+      "photos": [
+        {
+          "src": "/wedding/96485519e852/1861fad1ffb4.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/1679c30f4149.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/643a7f945e7d.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/f58701a712ea.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/b249d9e144c3.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/96485519e852/fc15d1f5826f.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/2fdb9cd6846e.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/e2420a8e7c05.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/3394380ea667.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/96485519e852/df42d3381ce4.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/96485519e852/4414f443a004.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/96485519e852/a6b9f1462b11.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/96485519e852/e9141c350058.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/828a8ea88fe2.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/fc35d28f4837.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/ca515291a68e.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/96485519e852/5e285720c42b.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/301c37d17929.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/96485519e852/8c56a16f2679.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/96485519e852/a925ff34dc4a.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/96485519e852/0e06f8a7fbd4.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/96485519e852/78418e732c00.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/96485519e852/bcde71c96541.webp",
+          "width": 1600,
+          "height": 1067
+        }
+      ]
+    },
+    {
+      "slug": "8c31c55c2589",
+      "title": "รดน้ำสังข์",
+      "photos": [
+        {
+          "src": "/wedding/8c31c55c2589/b0106bfd703a.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/5e0f492d59d1.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/6e8e4ab1074e.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/19984a0bf088.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/3007e83023a8.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/aac3c048509e.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/8b923abd0034.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/4e8d56eb4163.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/6d4b6ce89d89.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/d4669a6fbb3b.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/11ec3ceca493.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/7459c312995c.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/9c4ffd6d600f.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/f450a78f9226.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/991bb069e1d4.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/be0bd336861a.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/5b6ec9c87ff1.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/d1c389ea99a0.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/7cd88e3a14c8.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/ca491bd3a083.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/60dd65a2713b.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/fb844f2d03ae.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/868e26ae75f4.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/d29570359853.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/61d8628b9c03.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/c1e296854d70.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/2d81eedd9ee5.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/89f6501965b9.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/201390ab5ef5.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/abc784f52e02.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/8c31c55c2589/b962908fdc7b.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/8c31c55c2589/3c752db0baf0.webp",
+          "width": 1067,
+          "height": 1600
+        }
+      ]
+    },
+    {
+      "slug": "4ea64160714e",
+      "title": "ภาพคู่ชุดขาว",
+      "photos": [
+        {
+          "src": "/wedding/4ea64160714e/7a953ea36ecd.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/d8b9e5b51af5.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/3e012223362e.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/9c2d1202da64.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/4ea64160714e/84811b9f3877.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/b602bdcb63d2.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/d93709a0e68e.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/f03076462fee.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/63b097bb1031.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/8abb476a7aea.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/2bc16f087259.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/7875c43d8972.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/ea19ec1d839f.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/2d30500142ca.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/9d98b6d48921.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/4ea64160714e/40ed89de03bc.webp",
+          "width": 1067,
+          "height": 1600
+        }
+      ]
+    },
+    {
+      "slug": "0e5b464570f8",
+      "title": "ถ่ายรูปกับแขก",
+      "photos": [
+        {
+          "src": "/wedding/0e5b464570f8/eba0560f48ef.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/acbdfe90d98a.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/6428fadb417a.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/fafe212330ec.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/aabb520710a5.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/5b3617f82240.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/7ba12d273920.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/6a9c3633c1b2.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/df81f6318d89.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/36085353d99b.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/d5450f151679.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/b91871a0fdb9.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/83489b8df068.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/a61e706fbe49.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/0c1fe5198dec.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/208fd9da84bb.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/1fe97ebc135e.webp",
+          "width": 1264,
+          "height": 842
+        },
+        {
+          "src": "/wedding/0e5b464570f8/df7dd577d5ac.webp",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "src": "/wedding/0e5b464570f8/148adadfc3de.webp",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "src": "/wedding/0e5b464570f8/44188f0de506.webp",
+          "width": 1600,
+          "height": 1067
+        }
+      ]
+    }
+  ]
 }

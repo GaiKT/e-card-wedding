@@ -11,11 +11,11 @@ export type RecapMoment = {
 };
 
 export const recapMoments: RecapMoment[] = [
-  { time: "06:30", key: "arrival", icon: "🌅", album: "แขกมาถึง" },
+  { time: "06:30", key: "arrival", icon: "🌅", album: "แห่ขันหมาก" },
   { time: "07:09", key: "monks", icon: "🪷", album: "พิธีสงฆ์" },
   { time: "08:09", key: "ceremony", icon: "👰🏻🤵🏻", album: "พิธีแต่งงาน", highlight: true },
   { time: "09:09", key: "waterBlessing", icon: "🐚", album: "รดน้ำสังข์", highlight: true },
-  { time: "10:00", key: "lunch", icon: "🍽️", album: "งานเลี้ยง" },
+  { time: "10:00", key: "lunch", icon: "📸", album: "ถ่ายรูปกับแขก" },
 ];
 
 export const VENUE = {

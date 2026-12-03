@@ -44,7 +44,7 @@ const translations = {
     "together.totalDaysLabel": "Married for",
     "together.nextAnniversary": "Until our anniversary no. {n}",
     "together.happyAnniversary": "Happy {n} Year Anniversary!",
-    "together.since": "Since 19 November 2025, 06:30",
+    "together.since": "Since 19 November 2025, 09:09",
 
     // Our Story Section
     "story.title": "Our Love Story",
@@ -86,8 +86,8 @@ const translations = {
     "recap.date": "19 November 2025",
     "recap.timeSuffix": "",
     "recap.viewPhotos": "View photos",
-    "recap.arrival": "Guests Arrive",
-    "recap.arrivalDesc": "Family and friends gathered in the early morning light.",
+    "recap.arrival": "Khan Maak Procession",
+    "recap.arrivalDesc": "Family and friends danced the khan maak procession to the hall.",
     "recap.monks": "Buddhist Ceremony",
     "recap.monksDesc": "Monks offered blessings for an auspicious start to our marriage.",
     "recap.ceremony": "Khan Maak Procession & Wedding Ceremony",
@@ -96,8 +96,8 @@ const translations = {
     "recap.waterBlessing": "Water Pouring Ceremony",
     "recap.waterBlessingDesc":
       "Our elders poured blessed water and gave us their wishes for a happy life together.",
-    "recap.lunch": "Wedding Lunch",
-    "recap.lunchDesc": "Good food, laughter and photos with everyone we love.",
+    "recap.lunch": "Photos with Our Guests",
+    "recap.lunchDesc": "Laughter, a good meal, and a photo with everyone we love.",
 
     // Invitation keepsake
     "invitation.title": "Our Invitation Card",
@@ -179,7 +179,7 @@ const translations = {
     "together.totalDaysLabel": "ใช้ชีวิตคู่มาแล้ว",
     "together.nextAnniversary": "อีกกี่วันจะครบรอบ {n} ปี",
     "together.happyAnniversary": "สุขสันต์วันครบรอบแต่งงาน {n} ปี!",
-    "together.since": "นับตั้งแต่ 19 พฤศจิกายน 2568 เวลา 06:30 น.",
+    "together.since": "นับตั้งแต่ 19 พฤศจิกายน 2568 เวลา 09:09 น.",
 
     // Our Story Section
     "story.title": "เรื่องราวความรักของเรา",
@@ -221,8 +221,8 @@ const translations = {
     "recap.date": "19 พฤศจิกายน 2568",
     "recap.timeSuffix": "น.",
     "recap.viewPhotos": "ดูรูปช่วงนี้",
-    "recap.arrival": "แขกมาถึง",
-    "recap.arrivalDesc": "ครอบครัวและเพื่อนๆ มาพร้อมกันตั้งแต่เช้าตรู่",
+    "recap.arrival": "แห่ขันหมาก",
+    "recap.arrivalDesc": "ครอบครัวและเพื่อนๆ ร่วมขบวนแห่ขันหมากมาถึงศาลา",
     "recap.monks": "พิธีสงฆ์",
     "recap.monksDesc": "พระสงฆ์เจริญพระพุทธมนต์ เพื่อความเป็นสิริมงคลของชีวิตคู่",
     "recap.ceremony": "แห่ขันหมาก และพิธีแต่งงาน",
@@ -231,8 +231,8 @@ const translations = {
     "recap.waterBlessing": "รดน้ำสังข์",
     "recap.waterBlessingDesc":
       "ญาติผู้ใหญ่รดน้ำสังข์และให้พรให้เราใช้ชีวิตคู่อย่างมีความสุข",
-    "recap.lunch": "งานเลี้ยงอาหารกลางวัน",
-    "recap.lunchDesc": "อาหารอร่อย เสียงหัวเราะ และรูปถ่ายกับทุกคนที่เรารัก",
+    "recap.lunch": "ถ่ายรูปกับแขก",
+    "recap.lunchDesc": "เสียงหัวเราะ อาหารอร่อย และรูปหมู่กับทุกคนที่เรารัก",
 
     // Invitation keepsake
     "invitation.title": "การ์ดเชิญงานแต่งงาน",
