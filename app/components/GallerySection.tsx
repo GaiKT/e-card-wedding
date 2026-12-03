@@ -122,10 +122,7 @@ const GallerySection = () => {
   return (
     <section
       ref={ref}
-      className="py-20 relative overflow-hidden"
-      style={{
-        backgroundImage: `linear-gradient(rgba(255, 250, 250, 0.95), rgba(255, 245, 245, 0.95))`,
-      }}
+      className="py-20 md:py-28 relative overflow-hidden bg-white"
     >
       <div className="container mx-auto px-4">
         <motion.div

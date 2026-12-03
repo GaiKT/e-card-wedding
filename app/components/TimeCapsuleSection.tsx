@@ -38,7 +38,7 @@ const TimeCapsuleSection = ({ letters }: { letters: PublicCapsuleLetter[] }) => 
   return (
     <section
       ref={ref}
-      className="py-20 relative overflow-hidden bg-gradient-to-br from-amber-50 via-rose-50 to-pink-100"
+      className="py-20 md:py-28 relative overflow-hidden bg-white"
     >
       <div className="container mx-auto px-4">
         <motion.div

@@ -12,6 +12,7 @@ import SmoothScroll from "./components/SmoothScroll";
 import BrowserExtensionHandler from "./components/BrowserExtensionHandler";
 import MusicPlayer from "./components/MusicPlayer";
 import LandingGate from "./components/LandingGate";
+import SilkBackdrop from "./components/SilkBackdrop";
 import { toPublicLetters } from "@/data/time-capsule";
 
 // Re-render at most hourly so time-capsule letters unlock without a redeploy.
@@ -22,6 +23,8 @@ export default function Home() {
 
   return (
     <main className="min-h-screen relative">
+      {/* Silk shows through transparent sections; white sections cover it. */}
+      <SilkBackdrop />
       <LandingGate />
 
       <BrowserExtensionHandler />

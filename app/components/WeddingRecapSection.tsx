@@ -21,13 +21,7 @@ const WeddingRecapSection = () => {
   return (
     <section
       ref={ref}
-      className="py-20 relative overflow-hidden"
-      style={{
-        backgroundImage: `url('/bg/bg-2.webp')`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundAttachment: "fixed",
-      }}
+      className="py-20 md:py-28 relative overflow-hidden bg-white"
     >
       <div className="container mx-auto px-4 relative z-10">
         <motion.div

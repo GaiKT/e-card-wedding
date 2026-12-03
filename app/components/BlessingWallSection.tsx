@@ -61,13 +61,7 @@ const BlessingWallSection = () => {
   return (
     <section
       ref={ref}
-      className="py-20 relative overflow-hidden"
-      style={{
-        backgroundImage: `url('/bg/bg-cloud.webp')`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundAttachment: "fixed",
-      }}
+      className="py-20 md:py-28 relative overflow-hidden"
     >
       <div className="container mx-auto px-4 relative z-10">
         <motion.div

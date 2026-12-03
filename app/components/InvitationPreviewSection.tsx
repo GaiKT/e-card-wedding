@@ -18,13 +18,7 @@ const InvitationPreviewSection = () => {
   return (
     <section
       ref={ref}
-      className="py-20 relative overflow-hidden shadow-xl shadow-black"
-      style={{
-        backgroundImage: `url('/bg/bg-2-2.webp')`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundAttachment: "fixed",
-      }}
+      className="py-20 md:py-28 relative overflow-hidden"
     >
       {/* Bottom Left Pre-wedding Image */}
       <div

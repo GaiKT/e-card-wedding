@@ -1,318 +1,152 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useInView } from "react-intersection-observer";
 import Image from "next/image";
 import { useLanguage } from "../contexts/LanguageContext";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination, Autoplay, EffectFlip } from "swiper/modules";
+import { Autoplay, EffectFade, Pagination } from "swiper/modules";
 import "swiper/css";
-import "swiper/css/navigation";
+import "swiper/css/effect-fade";
 import "swiper/css/pagination";
-import "swiper/css/effect-flip";
 
+const HERO_IMAGES = [
+  "/hero/wedding-hero2.webp",
+  "/hero/wedding-hero1.webp",
+  "/hero/wedding-hero3.webp",
+  "/hero/wedding-hero4.webp",
+  "/hero/wedding-hero6.webp",
+  "/hero/wedding-hero5.webp",
+  "/hero/wedding-hero7.webp",
+];
+
+const scrollTo = (selector: string) => {
+  const el = document.querySelector(selector) as HTMLElement | null;
+  if (el) window.scrollTo({ top: el.offsetTop - 72, behavior: "smooth" });
+};
+
+const fadeUp = (delay: number) => ({
+  initial: { opacity: 0, y: 24 },
+  animate: { opacity: 1, y: 0 },
+  transition: { duration: 0.8, delay, ease: "easeOut" as const },
+});
+
+/** Sits on the silk backdrop (transparent background). */
 const HeroSection = () => {
   const { t } = useLanguage();
-  const [ref, inView] = useInView({
-    threshold: 0.3,
-    triggerOnce: true,
-  });
-
-  const preWeddingImages = [
-    "/hero/wedding-hero2.webp",
-    "/hero/wedding-hero1.webp",
-    "/hero/wedding-hero3.webp",
-    "/hero/wedding-hero4.webp",
-    "/hero/wedding-hero6.webp",
-    "/hero/wedding-hero5.webp",
-    "/hero/wedding-hero7.webp",
-  ];
 
   return (
-    <section
-      ref={ref}
-      className="relative min-h-screen overflow-hidden py-16 md:pt-20"
-      style={{
-        backgroundImage: `url('/bg/bg-bless.webp')`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundAttachment: "scroll",
-      }}
-    >
-      {/* Decorative floating elements - responsive */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-20 md:opacity-30">
-        <motion.div
-          animate={{
-            y: [0, -20, 0],
-            rotate: [0, 5, 0],
-            scale: [1, 1.1, 1],
-          }}
-          transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute top-20 left-4 md:left-10 w-12 h-12 md:w-20 md:h-20 bg-rose-200 rounded-full opacity-20 blur-xl"
-        />
-        <motion.div
-          animate={{
-            y: [0, 30, 0],
-            rotate: [0, -5, 0],
-            scale: [1, 0.9, 1],
-          }}
-          transition={{
-            duration: 5,
-            repeat: Infinity,
-            ease: "easeInOut",
-            delay: 1,
-          }}
-          className="absolute top-40 right-4 md:right-20 w-20 h-20 md:w-32 md:h-32 bg-pink-300 rounded-full opacity-15 blur-2xl"
-        />
-      </div>
-
-      <div className="container mx-auto px-4 min-h-screen flex items-center relative z-30 py-4 sm:py-8 md:py-16">
-        <div className="grid lg:grid-cols-2 gap-4 sm:gap-8 md:gap-12 items-center w-full">
-          {/* Left side - Text Content */}
-          <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: -50 }}
-            transition={{ duration: 1, ease: "easeOut" }}
-            className="text-center lg:text-left space-y-3 sm:space-y-4 md:space-y-6 lg:space-y-8 order-2 lg:order-1"
+    <section className="relative flex min-h-[100svh] items-center overflow-hidden pb-16 pt-28 md:pt-24">
+      <div className="container mx-auto grid items-center gap-10 px-4 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
+        {/* Text */}
+        <div className="order-2 text-center lg:order-1 lg:text-left">
+          <motion.p
+            {...fadeUp(0.1)}
+            className="font-inter inline-block rounded-full bg-white/70 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.3em] text-rose-500 backdrop-blur"
           >
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-              transition={{ duration: 1, delay: 0.3 }}
-              className=""
-            >
-              <div className="inline-block bg-white/90 backdrop-blur-sm rounded-full px-4 py-1 sm:px-6 sm:py-2 mb-4 sm:mb-6 shadow-lg border border-rose-100">
-                <span className="font-inter text-sm font-semibold text-rose-600 tracking-widest uppercase">
-                  {t("hero.badge")}
-                </span>
-              </div>
-              <div className="flex max-md:flex-col justify-center items-center lg:justify-between">
-                <h1 className="font-playfair text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl font-bold text-gray-800 leading-tight text-center lg:text-left">
-                  {t("hero.titleLine1")}
-                  <span className="block text-transparent bg-clip-text bg-gradient-to-r from-rose-500 via-pink-500 to-rose-600">
-                    {t("hero.titleLine2")}
-                  </span>
-                </h1>
-              </div>
-            </motion.div>
+            {t("hero.badge")}
+          </motion.p>
 
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-              transition={{ duration: 1, delay: 0.6 }}
-              className="space-y-3 sm:space-y-4 md:space-y-6"
-            >
-              <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-3 sm:p-4 md:p-6 shadow-xl border border-rose-100">
-                <h2 className="font-playfair text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-gray-800 mb-2">
-                  {t("hero.names")}
-                </h2>
-                <div className="flex items-center justify-center lg:justify-start space-x-4 text-gray-600">
-                  <div className="flex items-center space-x-2">
-                    <svg
-                      className="w-5 h-5 text-rose-500"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
-                      />
-                    </svg>
-                    <span className="font-inter font-semibold">
-                      {t("hero.date")}
-                    </span>
-                  </div>
-                </div>
-              </div>
+          <motion.h1
+            {...fadeUp(0.2)}
+            className="font-playfair mt-6 text-5xl font-bold leading-[1.1] text-stone-800 sm:text-6xl xl:text-7xl"
+          >
+            {t("hero.titleLine1")}
+            <span className="block text-rose-500">{t("hero.titleLine2")}</span>
+          </motion.h1>
 
-              <p className="font-inter text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed px-2 sm:px-4 md:px-0">
-                {t("hero.description")}
-              </p>
-
-              <motion.div className="flex flex-col sm:flex-row gap-2 sm:gap-3 md:gap-4 justify-center lg:justify-start px-2 sm:px-0">
-                <motion.button
-                  whileHover={{ scale: 1.05, y: -2 }}
-                  whileTap={{ scale: 0.95 }}
-                  onClick={() => {
-                    const element = document.querySelector(
-                      "#gallery"
-                    ) as HTMLElement;
-                    if (element) {
-                      const headerHeight = 80;
-                      const elementPosition = element.offsetTop - headerHeight;
-                      window.scrollTo({
-                        top: elementPosition,
-                        behavior: "smooth",
-                      });
-                    }
-                  }}
-                  className="bg-gradient-to-r from-rose-500 to-pink-500 text-white px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 rounded-full font-inter font-semibold text-sm sm:text-base md:text-lg shadow-xl hover:shadow-2xl transition-all duration-300"
-                >
-                  {t("hero.viewPhotos")}
-                </motion.button>
-                <motion.button
-                  whileHover={{ scale: 1.05, y: -2 }}
-                  whileTap={{ scale: 0.95 }}
-                  onClick={() => {
-                    const element = document.querySelector(
-                      "#blessings"
-                    ) as HTMLElement;
-                    if (element) {
-                      const headerHeight = 80;
-                      const elementPosition = element.offsetTop - headerHeight;
-                      window.scrollTo({
-                        top: elementPosition,
-                        behavior: "smooth",
-                      });
-                    }
-                  }}
-                  className="border-2 border-rose-300 text-rose-600 bg-white/80 backdrop-blur-sm px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 rounded-full font-inter font-semibold text-sm sm:text-base md:text-lg hover:bg-rose-50 transition-all duration-300"
-                >
-                  {t("hero.readBlessings")}
-                </motion.button>
-              </motion.div>
-            </motion.div>
+          <motion.div {...fadeUp(0.35)} className="mt-8">
+            <p className="font-playfair text-2xl font-semibold text-stone-700 md:text-3xl">{t("hero.names")}</p>
+            <p className="font-inter mt-2 text-stone-500">{t("hero.date")}</p>
           </motion.div>
 
-          {/* Right side - Image Swiper */}
-          <motion.div
-            initial={{ opacity: 0, x: 50 }}
-            animate={inView ? { opacity: 1, x: 0 } : { opacity: 0, x: 50 }}
-            transition={{ duration: 1, delay: 0.4 }}
-            className="relative order-1 lg:order-2 mb-4 sm:mb-8 lg:mb-0"
+          <motion.p
+            {...fadeUp(0.45)}
+            className="font-inter mx-auto mt-6 max-w-xl text-base leading-relaxed text-stone-600 md:text-lg lg:mx-0"
           >
-            <div className="relative w-full">
-              {/* Swiper Container */}
-              <Swiper
-                modules={[Navigation, Pagination, Autoplay, EffectFlip]}
-                spaceBetween={30}
-                slidesPerView={1}
-                autoplay={{
-                  delay: 4000,
-                  disableOnInteraction: false,
-                  pauseOnMouseEnter: true,
-                }}
-                effect="flip"
-                flipEffect={{
-                  slideShadows: false,
-                  limitRotation: true,
-                }}
-                loop={true}
-                className="wedding-swiper"
-              >
-                {preWeddingImages.map((image, index) => (
-                  <SwiperSlide key={index}>
-                    <motion.div
-                      initial={{ opacity: 0, scale: 0.8 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      transition={{ duration: 0.8, ease: "easeOut" }}
-                      className="relative"
-                    >
-                      <div className="relative overflow-hidden border-4 md:border-8 border-white/80 backdrop-blur-sm">
-                        <Image
-                          src={image}
-                          alt={`Pre-wedding photo ${index + 1}`}
-                          width={500}
-                          height={500}
-                          className="w-full h-[300px] sm:h-[400px] md:h-[550px] object-cover"
-                          loading={index === 0 ? "eager" : "lazy"}
-                          priority={index === 0}
-                          placeholder="blur"
-                          blurDataURL="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAIAAoDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAv/xAAhEAACAQMDBQAAAAAAAAAAAAABAgMABAUGIWEREiMxUf/EABUBAQEAAAAAAAAAAAAAAAAAAAMF/8QAGhEAAgIDAAAAAAAAAAAAAAAAAAECEgMRkf/aAAwDAQACEQMRAD8AltJagyeH0AthI5xdrLcNM91BF5pX2HaH9bcfaSXWGaRmknyojznyDzR+ya2Z3qBXSrKf8"
-                          sizes="(max-width: 640px) 300px, (max-width: 768px) 400px, 550px"
-                        />
+            {t("hero.description")}
+          </motion.p>
 
-                        {/* Overlay gradient */}
-                        {/* <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent rounded-2xl to-transparent" /> */}
-
-                        {/* Floating hearts */}
-                        <motion.div
-                          animate={{
-                            y: [0, -10, 0],
-                            opacity: [0.5, 1, 0.5],
-                          }}
-                          transition={{ duration: 3, repeat: Infinity }}
-                          className="absolute top-2 right-2 md:top-4 md:right-4 text-lg md:text-2xl"
-                        >
-                          💕
-                        </motion.div>
-                        <motion.div
-                          animate={{
-                            y: [0, -15, 0],
-                            opacity: [0.3, 0.8, 0.3],
-                          }}
-                          transition={{
-                            duration: 4,
-                            repeat: Infinity,
-                            delay: 1,
-                          }}
-                          className="absolute bottom-2 left-2 md:bottom-4 md:left-4 text-base md:text-xl"
-                        >
-                          💖
-                        </motion.div>
-                      </div>
-
-                      {/* Decorative frame */}
-                      {/* <div className="absolute -inset-4 bg-gradient-to-r from-rose-200 via-pink-200 to-rose-200 rounded-3xl opacity-30 -z-10 blur-lg" /> */}
-                    </motion.div>
-                  </SwiperSlide>
-                ))}
-              </Swiper>
-
-              {/* Side decorative elements */}
-              <motion.div
-                animate={{ rotate: [0, 5, 0] }}
-                transition={{ duration: 4, repeat: Infinity }}
-                className="absolute -top-4 -right-4 md:-top-8 md:-right-8 w-8 h-8 md:w-16 md:h-16 bg-gradient-to-br from-rose-300 to-pink-300 rounded-full opacity-40 blur-sm"
-              />
-              <motion.div
-                animate={{ rotate: [0, -5, 0] }}
-                transition={{ duration: 5, repeat: Infinity, delay: 1 }}
-                className="absolute -bottom-4 -left-4 md:-bottom-8 md:-left-8 w-6 h-6 md:w-12 md:h-12 bg-gradient-to-br from-pink-300 to-rose-300 rounded-full opacity-50 blur-sm"
-              />
-            </div>
+          <motion.div {...fadeUp(0.55)} className="mt-8 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
+            <button
+              onClick={() => scrollTo("#gallery")}
+              className="font-inter rounded-full bg-rose-500 px-8 py-3.5 font-semibold text-white shadow-lg shadow-rose-500/20 transition hover:bg-rose-600"
+            >
+              {t("hero.viewPhotos")}
+            </button>
+            <button
+              onClick={() => scrollTo("#blessings")}
+              className="font-inter rounded-full border border-rose-200 bg-white/70 px-8 py-3.5 font-semibold text-rose-600 backdrop-blur transition hover:bg-white"
+            >
+              {t("hero.readBlessings")}
+            </button>
           </motion.div>
         </div>
+
+        {/* Photos */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.96 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
+          className="order-1 mx-auto w-full max-w-[15rem] sm:max-w-sm md:max-w-md lg:order-2"
+        >
+          <div className="overflow-hidden rounded-[2rem] bg-white p-2 shadow-2xl shadow-rose-900/10">
+            <Swiper
+              modules={[Autoplay, EffectFade, Pagination]}
+              effect="fade"
+              fadeEffect={{ crossFade: true }}
+              autoplay={{ delay: 4500, disableOnInteraction: false }}
+              pagination={{ clickable: true }}
+              loop
+              className="hero-swiper overflow-hidden rounded-[1.6rem]"
+            >
+              {HERO_IMAGES.map((src, index) => (
+                <SwiperSlide key={src}>
+                  <div className="relative aspect-[4/5]">
+                    <Image
+                      src={src}
+                      alt={`Gai & Donut ${index + 1}`}
+                      fill
+                      sizes="(max-width: 640px) 90vw, 448px"
+                      className="hero-kenburns object-cover"
+                      priority={index === 0}
+                    />
+                  </div>
+                </SwiperSlide>
+              ))}
+            </Swiper>
+          </div>
+        </motion.div>
       </div>
 
-      {/* Scroll indicator */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={inView ? { opacity: 1 } : { opacity: 0 }}
-        transition={{ duration: 1, delay: 1.2 }}
-        className="absolute bottom-10 sm:bottom-8 left-1/2 transform -translate-x-1/2"
+      <button
+        onClick={() => scrollTo("#together")}
+        className="font-inter absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-sm text-stone-500 transition hover:text-rose-500 md:flex"
       >
-        <motion.div
-          animate={{ y: [0, 10, 0] }}
-          transition={{ duration: 2, repeat: Infinity }}
-          className="flex flex-col items-center cursor-pointer text-gray-600 hover:text-rose-500 transition-colors duration-300"
-        >
-          <span className="font-inter text-xs md:text-sm mb-2 sm:block">
-            {t("hero.exploreStory")}
-          </span>
-          <motion.div
-            whileHover={{ scale: 1.1 }}
-            className="w-6 h-6 md:w-8 md:h-8 border-2 border-current rounded-full flex items-center justify-center"
-          >
-            <svg
-              className="w-4 h-4"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M19 14l-7 7m0 0l-7-7m7 7V3"
-              />
-            </svg>
-          </motion.div>
-        </motion.div>
-      </motion.div>
+        {t("hero.exploreStory")}
+        <span className="block h-8 w-px bg-current opacity-60" />
+      </button>
+
+      <style jsx global>{`
+        .hero-swiper .swiper-pagination-bullet {
+          background: #fff;
+          opacity: 0.6;
+        }
+        .hero-swiper .swiper-pagination-bullet-active {
+          opacity: 1;
+          width: 18px;
+          border-radius: 999px;
+        }
+        .hero-swiper .swiper-slide-active .hero-kenburns {
+          animation: heroKenBurns 6s ease-out both;
+        }
+        @keyframes heroKenBurns {
+          from { transform: scale(1.08); }
+          to { transform: scale(1); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .hero-swiper .swiper-slide-active .hero-kenburns { animation: none; }
+        }
+      `}</style>
     </section>
   );
 };
