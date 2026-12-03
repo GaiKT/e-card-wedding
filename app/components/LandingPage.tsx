@@ -28,7 +28,7 @@ const LandingPage = ({ onEnter }: LandingPageProps) => {
           transition={{ duration: 0.8 }}
           className="fixed inset-0 z-[100] flex items-center justify-center"
           style={{
-            backgroundImage: `url('/bg/bg-1.jpg')`,
+            backgroundImage: `url('/bg/bg-1.webp')`,
             backgroundSize: "cover",
             backgroundPosition: "center",
           }}

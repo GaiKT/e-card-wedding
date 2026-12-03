@@ -100,7 +100,7 @@ const Navigation = () => {
             <span className="font-playfair hidden md:inline-block text-red-800 text-xs">
               19.11.2025
             </span>
-            {/* <Image src="/logo/logo.png" alt="Logo" width={100} height={100} /> */}
+            {/* <Image src="/logo/logo.webp" alt="Logo" width={100} height={100} /> */}
           </motion.div>
 
           {/* Desktop Navigation */}

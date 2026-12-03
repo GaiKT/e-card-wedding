@@ -13,7 +13,7 @@ const ThankYouSection = () => {
       ref={ref}
       className="py-24 relative overflow-hidden"
       style={{
-        backgroundImage: `url('/bg/bg-1.jpg')`,
+        backgroundImage: `url('/bg/bg-1.webp')`,
         backgroundSize: "cover",
         backgroundPosition: "center",
       }}

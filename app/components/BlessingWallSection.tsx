@@ -63,7 +63,7 @@ const BlessingWallSection = () => {
       ref={ref}
       className="py-20 relative overflow-hidden"
       style={{
-        backgroundImage: `url('/bg/bg-cloud.jpg')`,
+        backgroundImage: `url('/bg/bg-cloud.webp')`,
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundAttachment: "fixed",

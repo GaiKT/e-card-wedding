@@ -20,7 +20,7 @@ const InvitationPreviewSection = () => {
       ref={ref}
       className="py-20 relative overflow-hidden shadow-xl shadow-black"
       style={{
-        backgroundImage: `url('/bg/bg-2-2.png')`,
+        backgroundImage: `url('/bg/bg-2-2.webp')`,
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundAttachment: "fixed",
@@ -30,7 +30,7 @@ const InvitationPreviewSection = () => {
       <div
         className="absolute bottom-0 left-[-100px] h-[720px] w-[720px] lg:z-30 max-md:hidden"
         style={{
-          backgroundImage: `url('/pre-wedding-no-bg/wedding-without-bg2.png')`,
+          backgroundImage: `url('/pre-wedding-no-bg/wedding-without-bg2.webp')`,
           backgroundSize: "contain",
           backgroundRepeat: "no-repeat",
           backgroundPosition: "center",

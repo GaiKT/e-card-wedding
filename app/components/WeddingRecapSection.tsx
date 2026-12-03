@@ -23,7 +23,7 @@ const WeddingRecapSection = () => {
       ref={ref}
       className="py-20 relative overflow-hidden"
       style={{
-        backgroundImage: `url('/bg/bg-2.png')`,
+        backgroundImage: `url('/bg/bg-2.webp')`,
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundAttachment: "fixed",

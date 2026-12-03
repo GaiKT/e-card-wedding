@@ -19,13 +19,13 @@ const HeroSection = () => {
   });
 
   const preWeddingImages = [
-    "/hero/wedding-hero2.jpg",
-    "/hero/wedding-hero1.jpg",
-    "/hero/wedding-hero3.jpg",
-    "/hero/wedding-hero4.jpg",
-    "/hero/wedding-hero6.jpg",
-    "/hero/wedding-hero5.jpg",
-    "/hero/wedding-hero7.jpg",
+    "/hero/wedding-hero2.webp",
+    "/hero/wedding-hero1.webp",
+    "/hero/wedding-hero3.webp",
+    "/hero/wedding-hero4.webp",
+    "/hero/wedding-hero6.webp",
+    "/hero/wedding-hero5.webp",
+    "/hero/wedding-hero7.webp",
   ];
 
   return (
@@ -33,7 +33,7 @@ const HeroSection = () => {
       ref={ref}
       className="relative min-h-screen overflow-hidden py-16 md:pt-20"
       style={{
-        backgroundImage: `url('/bg/bg-bless.jpg')`,
+        backgroundImage: `url('/bg/bg-bless.webp')`,
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundAttachment: "scroll",

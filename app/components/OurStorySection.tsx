@@ -31,42 +31,42 @@ const OurStorySection = () => {
       date: t("story.firstMeetDate"),
       story: t("story.firstMeetDesc"),
       position: "left",
-      url: "/our-story/firstchat.jpg",
+      url: "/our-story/firstchat.webp",
     },
     {
       title: t("story.feeling"),
       date: t("story.feelingDate"),
       story: t("story.feelingDesc"),
       position: "right",
-      url: "/our-story/gaming.jpg",
+      url: "/our-story/gaming.webp",
     },
     {
       title: t("story.firstDate"),
       date: t("story.firstDateDate"),
       story: t("story.firstDateDesc"),
       position: "left",
-      url: "/our-story/firstdate.jpg",
+      url: "/our-story/firstdate.webp",
     },
     {
       title: t("story.pet"),
       date: t("story.petDate"),
       story: t("story.petDesc"),
       position: "right",
-      url: "/our-story/pet.jpg",
+      url: "/our-story/pet.webp",
     },
     {
       title: t("story.bigtrip"),
       date: t("story.bigtripDate"),
       story: t("story.bigtripDesc"),
       position: "left",
-      url: "/our-story/bigtrip.jpg",
+      url: "/our-story/bigtrip.webp",
     },
     {
       title: t("story.proposal"),
       date: t("story.proposalDate"),
       story: t("story.proposalDesc"),
       position: "right",
-      url: "/our-story/proposal.gif",
+      url: "/our-story/proposal.webp",
     },
   ];
 
@@ -76,7 +76,7 @@ const OurStorySection = () => {
       ref={ref}
       className="py-12 md:py-20 bg-gradient-to-b from-rose-50 via-orange-50 to-pink-100 relative overflow-hidden min-h-screen"
       style={{
-        backgroundImage: `url('/bg/bg-bless.jpg')`,
+        backgroundImage: `url('/bg/bg-bless.webp')`,
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundAttachment: "scroll",
@@ -87,7 +87,7 @@ const OurStorySection = () => {
         <div
           className="absolute bottom-0 -right-25 h-[750px] w-[720px] lg:z-30 max-md:hidden"
           style={{
-            backgroundImage: `url('/pre-wedding-no-bg/wedding-without-bg.png')`,
+            backgroundImage: `url('/pre-wedding-no-bg/wedding-without-bg.webp')`,
             backgroundSize: "contain",
             backgroundRepeat: "no-repeat",
             backgroundPosition: "center",
