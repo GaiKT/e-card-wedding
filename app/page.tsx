@@ -1,33 +1,29 @@
-"use client";
-
-import { useState } from "react";
 import Navigation from "./components/Navigation";
 import HeroSection from "./components/HeroSection";
-import CountdownSection from "./components/CountdownSection";
-import WeddingPlanSection from "./components/WeddingPlanSection";
+import TogetherSection from "./components/TogetherSection";
 import OurStorySection from "./components/OurStorySection";
+import WeddingRecapSection from "./components/WeddingRecapSection";
 import InvitationPreviewSection from "./components/InvitationPreviewSection";
-import LocationSection from "./components/LocationSection";
-import PreWeddingGallerySection from "./components/PreWeddingGallerySection";
-import BlessUsSection from "./components/BlessUsSection";
+import GallerySection from "./components/GallerySection";
+import BlessingWallSection from "./components/BlessingWallSection";
+import TimeCapsuleSection from "./components/TimeCapsuleSection";
+import ThankYouSection from "./components/ThankYouSection";
 import SmoothScroll from "./components/SmoothScroll";
 import BrowserExtensionHandler from "./components/BrowserExtensionHandler";
 import MusicPlayer from "./components/MusicPlayer";
-import LandingPage from "./components/LandingPage";
+import LandingGate from "./components/LandingGate";
+import { toPublicLetters } from "@/data/time-capsule";
+
+// Re-render at most hourly so time-capsule letters unlock without a redeploy.
+export const revalidate = 3600;
 
 export default function Home() {
-  const [showLanding, setShowLanding] = useState(true);
-
-  const handleEnter = () => {
-    setShowLanding(false);
-  };
+  const letters = toPublicLetters(Date.now());
 
   return (
     <main className="min-h-screen relative">
-      {/* Landing Page */}
-      {showLanding && <LandingPage onEnter={handleEnter} />}
+      <LandingGate />
 
-      {/* Main Content */}
       <BrowserExtensionHandler />
       <Navigation />
       <SmoothScroll />
@@ -37,33 +33,35 @@ export default function Home() {
         <HeroSection />
       </div>
 
-      <div id="countdown">
-        <CountdownSection />
-      </div>
-
-      <div id="wedding-plan">
-        <WeddingPlanSection />
+      <div id="together">
+        <TogetherSection />
       </div>
 
       <div id="story">
         <OurStorySection />
       </div>
 
+      <div id="recap">
+        <WeddingRecapSection />
+      </div>
+
       <div id="invitation">
         <InvitationPreviewSection />
       </div>
 
-      <div id="location">
-        <LocationSection />
-      </div>
-
       <div id="gallery">
-        <PreWeddingGallerySection />
+        <GallerySection />
       </div>
 
       <div id="blessings">
-        <BlessUsSection />
+        <BlessingWallSection />
       </div>
+
+      <div id="capsule">
+        <TimeCapsuleSection letters={letters} />
+      </div>
+
+      <ThankYouSection />
     </main>
   );
 }

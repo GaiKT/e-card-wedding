@@ -31,7 +31,6 @@ const nextConfig: NextConfig = {
       "framer-motion",
       "swiper",
       "react-intersection-observer",
-      "prisma"
     ],
   },
   // Optimize for turbopack
@@ -56,6 +55,15 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/pre-wedding-no-bg/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+      {
+        source: '/wedding/:path*',
         headers: [
           {
             key: 'Cache-Control',

@@ -67,11 +67,11 @@ const LandingPage = ({ onEnter }: LandingPageProps) => {
 
               {/* Subtitle */}
               <p className="font-inter text-xl md:text-2xl text-white/90 mb-8 drop-shadow-md">
-                We&apos;re Getting Married!
+                Just Married · Our Forever Begins
               </p>
 
               <p className="font-inter text-lg text-white/80 mb-12 drop-shadow-md">
-                เชิญร่วมเฉลิมฉลองวันแห่งความสุขของเรา
+                บ้านแห่งความทรงจำ และจุดเริ่มต้นของชีวิตคู่เรา
               </p>
 
               {/* Enter Button */}
@@ -91,7 +91,7 @@ const LandingPage = ({ onEnter }: LandingPageProps) => {
 
                 {/* Button text */}
                 <span className="relative z-10 flex items-center space-x-2">
-                  <span>เปิดการ์ดเชิญ</span>
+                  <span>เข้าสู่ความทรงจำ</span>
                   <motion.svg
                     className="w-5 h-5"
                     fill="none"
@@ -121,8 +121,7 @@ const LandingPage = ({ onEnter }: LandingPageProps) => {
                 transition={{ delay: 0.5 }}
                 className="mt-12 text-white/70 font-inter text-sm"
               >
-                <p>วันพุธที่ 19 พฤศจิกายน 2568</p>
-                <p>เวลา 06:30 น.</p>
+                <p>แต่งงานเมื่อ 19 พฤศจิกายน 2568</p>
               </motion.div>
             </motion.div>
           </div>

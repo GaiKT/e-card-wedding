@@ -12,85 +12,39 @@ interface LanguageContextType {
 
 const translations = {
   en: {
-    // Hero Section
-    "hero.saveTheDate": "Save The Date",
-    "hero.weAreGetting": "We're Getting",
-    "hero.married": "Married!",
+    // Hero
+    "hero.badge": "Just Married",
+    "hero.titleLine1": "Our Forever",
+    "hero.titleLine2": "Has Begun",
     "hero.names": "Natthapong & Natthapon",
-    "hero.date": "Wednesday, 19th November 2025",
-    "hero.time": "07:09 AM",
+    "hero.date": "Married on Wednesday, 19th November 2025",
     "hero.description":
-      "Join us as we celebrate the beginning of our forever journey. Your presence would make our special day even more magical.",
-    "hero.viewInvitation": "View Invitation",
-    "hero.rsvp": "RSVP",
+      "Thank you for every bit of love and every blessing. This is where we keep the moments that matter and where our life together begins.",
+    "hero.viewPhotos": "Wedding Photos",
+    "hero.readBlessings": "Read Blessings",
     "hero.exploreStory": "Explore Our Story",
 
     // Navigation
     "nav.home": "Home",
-    "nav.countdown": "Countdown",
-    "nav.plan": "Wedding Plan",
+    "nav.together": "Together",
     "nav.story": "Our Story",
-    "nav.invitation": "Invitation",
-    "nav.location": "Location",
+    "nav.recap": "Wedding Day",
     "nav.gallery": "Gallery",
     "nav.blessings": "Blessings",
+    "nav.capsule": "Time Capsule",
 
-    // Countdown Section
-    "countdown.title": "Counting Down",
-    "countdown.description":
-      "Every moment brings us closer to our special day. Join us as we count down to forever.",
-    "countdown.days": "Days",
-    "countdown.hours": "Hours",
-    "countdown.minutes": "Minutes",
-    "countdown.seconds": "Seconds",
-    "countdown.saveTheDate": "Save the Date",
-    "countdown.addToCalendar": "Add to Calendar",
-    "countdown.setReminder": "Set Reminder",
-    "countdown.married": "We're Married!",
-    "countdown.justMarried": "Just Married!",
-    "countdown.thankYou":
-      "Thank you for being part of our magical day. Our forever journey has begun!",
-
-    // Wedding Plan Section
-    "plan.title": "Wedding Plan",
-    "plan.description":
-      "Spend a day filled with love, laughter, and unforgettable moments. Here's what we have planned for our special celebration.",
-    "plan.guestArrival": "Guest Arrival & Welcome",
-    "plan.guestArrivalDesc":
-      "Check-in and welcome drinks as guests arrive and mingle.",
-    "plan.buddha": "Buddhist Ceremony",
-    "plan.buddhaDesc": "A traditional Buddhist ceremony for blessings.",
-    "plan.prePhotosDesc":
-      "Family and bridal party photos before the ceremony begins.",
-    "plan.ceremony": "Procession & Wedding Ceremony",
-    "plan.ceremonyDesc":
-      "The sacred moment as Gai & Donut exchange vows and rings.",
-    "plan.blessings": "Water Pouring Ceremony & Blessings from Elders",
-    "plan.blessingsDesc":
-      "A heartfelt moment for family and friends to offer their blessings.",
-    "plan.congratulations": "Congratulations & Photos",
-    "plan.congratulationsDesc":
-      "Receive well-wishes and capture precious moments with loved ones.",
-    "plan.lunch": "Wedding Lunch Reception",
-    "plan.lunchDesc":
-      "A delicious course meal with speeches from family and friends.",
-
-    // Important Notes
-    "plan.importantNotes": "Important Notes",
-    "plan.dressCode": "Dress Code",
-    "plan.dressCodeDesc":
-      "Traditional Thai attire recommended. Men: Light colors (cream, beige, light blue). Women: Traditional Thai dress or elegant long dress in soft colors (avoid black, dark colors).",
-    "plan.unplugged": "Unplugged Ceremony",
-    "plan.unpluggedDesc":
-      "Please keep phones and cameras away during the ceremony to be fully present.",
-    "plan.gifts": "Gifts",
-    "plan.giftsDesc":
-      "Your presence is our present! If you wish to give, monetary gifts are appreciated.",
-    "plan.transportation": "Transportation",
-    "plan.transportationDesc":
-      "Parking is available at the venue. Please arrive 30 minutes early.",
-    "plan.duration": "Duration",
-    "plan.highlight": "Highlight",
+    // Together (count-up)
+    "together.title": "Together Since",
+    "together.description":
+      "Every second since we said “I do” — and still counting.",
+    "together.years": "Years",
+    "together.months": "Months",
+    "together.days": "Days",
+    "together.daysUnit": "days",
+    "together.totalDaysLabel": "Married for",
+    "together.nextAnniversary": "Until our anniversary no. {n}",
+    "together.happyAnniversary": "Happy {n} Year Anniversary!",
+    "together.since": "Since 19 November 2025, 06:30",
 
     // Our Story Section
     "story.title": "Our Love Story",
@@ -104,6 +58,7 @@ const translations = {
     "story.feelingDate": "Every Day",
     "story.feelingDesc":
       "We share so many interests like gaming, watching anime, and singing. What used to be solo activities became so much more joyful with her in my life.",
+    "story.firstDate": "Our First Date",
     "story.firstDateDate": "Before Valentine's Day 2017",
     "story.firstDateDesc":
       "Our first date was a magical evening filled with laughter and connection. We explored the city together, sharing stories and dreams over a candlelit dinner.",
@@ -121,152 +76,110 @@ const translations = {
       "In a moment filled with love and anticipation, I proposed to my partner in our favorite spot, surrounded by the beauty of nature. It was a heartfelt moment that we will cherish forever.",
     "story.andNow": "And Now...",
     "story.nextChapter":
-      "We're ready to start the next chapter of our story together. We can't wait to celebrate this special day with our beloved family and friends, and create memories that will last a lifetime.",
+      "On 19 November 2025 we said “I do” surrounded by the people we love most. This is where the next chapter of our story begins.",
     "story.forever": "Forever & Always",
 
-    // Invitation Section
+    // Wedding day recap
+    "recap.title": "Our Wedding Day",
+    "recap.description":
+      "A look back at the morning we became family — moment by moment.",
+    "recap.date": "19 November 2025",
+    "recap.timeSuffix": "",
+    "recap.viewPhotos": "View photos",
+    "recap.arrival": "Guests Arrive",
+    "recap.arrivalDesc": "Family and friends gathered in the early morning light.",
+    "recap.monks": "Buddhist Ceremony",
+    "recap.monksDesc": "Monks offered blessings for an auspicious start to our marriage.",
+    "recap.ceremony": "Khan Maak Procession & Wedding Ceremony",
+    "recap.ceremonyDesc":
+      "The procession, the vows and the rings — the moment Gai & Donut became husband and wife.",
+    "recap.waterBlessing": "Water Pouring Ceremony",
+    "recap.waterBlessingDesc":
+      "Our elders poured blessed water and gave us their wishes for a happy life together.",
+    "recap.lunch": "Wedding Lunch",
+    "recap.lunchDesc": "Good food, laughter and photos with everyone we love.",
+
+    // Invitation keepsake
     "invitation.title": "Our Invitation Card",
     "invitation.description":
-      "We are honored to invite you to celebrate our special day. Please see the details of the invitation card below.",
-    "invitation.saveDate": "Save the Date",
-    "invitation.saveDateDesc":
-      "We look forward to celebrating with you on this special day.",
-    "invitation.date": "Wednesday, 19th November 2025",
-    "invitation.time": "06:30 AM",
+      "The card that brought everyone together — kept here as a memory.",
 
-    // Wedding Location Section
-    "location.title": "Wedding Location",
-    "location.description": "Our wedding venue is...",
-    "location.venue": "Venue",
-    "location.name": "Nong Chang District Community Hall",
-    "location.address": "123 Moo 5, Nong Chang, Uthai Thani 61110, Thailand",
-    "location.time": "07:09 AM - 12:00 PM",
-    "location.additionalInfo": "Parking available at the venue.",
-    "location.transport": "Transportation",
-    "location.transportDesc":
-      "We'll provide shuttle service between the ceremony and reception venues for your convenience.",
-    "location.parking": "Parking",
-    "location.parkingDesc": "Parking is available at the venue.",
-    "location.mapTitle": "Find Us Here",
-    "location.mapDescription": "Explore the venue location on the map",
-    "location.openInMaps": "Open in Maps",
-    "location.getDirections": "Get Directions",
-    "location.addToCalendar": "Add to Calendar",
-
-    // Gallery Section
-    "gallery.title": "Our Journey Together",
+    // Gallery
+    "gallery.title": "Our Gallery",
     "gallery.description":
-      "A glimpse into our beautiful journey together. These moments captured the essence of our love and the excitement for our future.",
+      "Moments from our wedding day and the pre-wedding shoot that came before it.",
+    "gallery.preWedding": "Pre-wedding",
     "gallery.carousel": "Carousel",
     "gallery.grid": "Grid",
+    "gallery.loadMore": "Load more",
+    "gallery.original": "Original file",
     "gallery.capturedMemories": "Captured Memories",
     "gallery.memoriesDesc":
-      "Each photo tells a story of our love, our laughter, and our dreams for the future. We can't wait to create new memories with all of you on our special day.",
-    "gallery.viewFull": "View Full Gallery",
-    "gallery.download": "Download Photos",
+      "Spotted yourself? Every photo from the day is in our shared album — feel free to download your favourites.",
+    "gallery.viewFull": "View as grid",
+    "gallery.allPhotosDrive": "All photos on Google Drive",
 
-    // Blessings Section
-    "blessings.title": "Bless Us",
+    // Blessings
+    "blessings.title": "Blessings",
     "blessings.description":
-      "Your love and support mean the world to us. Share your blessings, wishes, and warm messages as we embark on this beautiful journey together.",
-    "blessings.sendTitle": "Send Your Blessings",
-    "blessings.name": "Your Name",
-    "blessings.namePlaceholder": "Enter your name",
-    "blessings.email": "Email (Optional)",
-    "blessings.emailPlaceholder": "Enter your email",
-    "blessings.willAttend": "Will you attend?",
-    "blessings.willAttendYes": "Yes, I'll be there!",
-    "blessings.willAttendNo": "No, I can't make it.",
-    "blessings.message": "Your Blessing",
-    "blessings.messagePlaceholder":
-      "Share your wishes, blessings, or a special message for the couple...",
-    "blessings.send": "Send Blessing 💕",
-    "blessings.thankYou": "Thank You!",
-    "blessings.thankYouDesc":
-      "Your kind words and blessings mean the world to us.",
-    "blessings.showQRCode": "Send a gift to the couple 💕",
-    "blessings.received":
-      "Your beautiful blessing has been received with love.",
-    "blessings.recent": "Recent Blessings",
-    "blessings.viewAll": "View All Blessings",
-    "blessings.presence": "Your Presence is Our Present",
-    "blessings.presenceDesc":
-      "Having you share in our special day is the greatest gift we could ask for. Your love, support, and blessings mean everything to us as we begin this new chapter together.",
+      "{n} messages of love from our family and friends. We read every single one.",
+    "blessings.ofTheDay": "Blessing of the day",
+    "blessings.another": "Show another",
+    "blessings.search": "Search by name or message",
+    "blessings.noResults": "No blessings match your search.",
+    "blessings.showMore": "Show more",
 
-    // Common
-    "common.location": "Location",
-    "common.duration": "Duration",
-    "common.time": "Time",
+    // Time capsule
+    "capsule.title": "Time Capsule",
+    "capsule.description":
+      "Letters we wrote to our future selves. Each one opens on its own day.",
+    "capsule.opensOn": "Opens on",
+    "capsule.daysLeft": "{n} days to go",
+    "capsule.tapToRead": "Tap to read 💌",
+    "capsule.refresh": "Unlocked! Refresh the page to read",
+    "capsule.close": "Close",
+    "capsule.note": "Letters appear here automatically on their opening day.",
+
+    // Thank you
+    "thanks.title": "Thank You",
+    "thanks.message":
+      "To everyone who came, sent a blessing, helped behind the scenes or cheered us on from afar — thank you.\nYour love made our day more beautiful than we ever imagined, and we will carry it with us for the rest of our lives.",
+    "thanks.signature": "With love, Gai & Donut",
   },
   th: {
-    // Hero Section
-    "hero.saveTheDate": "จดวันที่ไว้",
-    "hero.weAreGetting": "เรากำลังจะ",
-    "hero.married": "แต่งงาน!",
+    // Hero
+    "hero.badge": "Just Married",
+    "hero.titleLine1": "เราแต่งงาน",
+    "hero.titleLine2": "กันแล้ว!",
     "hero.names": "ณัฐพงษ์ & ณัฐพร",
-    "hero.date": "วันพุธ ที่ 19 พฤศจิกายน 2568",
-    "hero.time": "07:09 น.",
+    "hero.date": "แต่งงานเมื่อวันพุธที่ 19 พฤศจิกายน 2568",
     "hero.description":
-      "ร่วมเฉลิมฉลองการเริ่มต้นเส้นทางแห่งความรักนิรันดร์ของเรา การมาร่วมงานของคุณจะทำให้วันพิเศษของเราแสนวิเศษยิ่งขึ้น",
-    "hero.viewInvitation": "ดูการ์ดเชิญ",
-    "hero.rsvp": "ยืนยันการเข้าร่วม",
+      "ขอบคุณทุกความรักและทุกคำอวยพร ที่นี่คือที่เก็บช่วงเวลาสำคัญของเรา และจุดเริ่มต้นของชีวิตคู่",
+    "hero.viewPhotos": "ดูภาพวันงาน",
+    "hero.readBlessings": "อ่านคำอวยพร",
     "hero.exploreStory": "ดูเรื่องราวของเรา",
 
     // Navigation
     "nav.home": "หน้าแรก",
-    "nav.countdown": "นับถอยหลัง",
-    "nav.plan": "กำหนดการงาน",
+    "nav.together": "เวลาของเรา",
     "nav.story": "เรื่องราวของเรา",
-    "nav.invitation": "การ์ดเชิญ",
-    "nav.location": "สถานที่",
+    "nav.recap": "วันแต่งงาน",
     "nav.gallery": "ภาพถ่าย",
-    "nav.blessings": "อวยพร",
+    "nav.blessings": "คำอวยพร",
+    "nav.capsule": "ไทม์แคปซูล",
 
-    // Countdown Section
-    "countdown.title": "นับถอยหลัง",
-    "countdown.description":
-      "ทุกช่วงเวลาพาเราเข้าใกล้วันพิเศษมากขึ้น ร่วมนับถอยหลังไปสู่ความรักนิรันดร์กับเรา",
-    "countdown.days": "วัน",
-    "countdown.hours": "ชั่วโมง",
-    "countdown.minutes": "นาที",
-    "countdown.seconds": "วินาที",
-    "countdown.saveTheDate": "จดวันที่ไว้",
-    "countdown.addToCalendar": "เพิ่มลงปฏิทิน",
-    "countdown.setReminder": "ตั้งการแจ้งเตือน",
-    "countdown.married": "เราแต่งงานแล้ว!",
-    "countdown.justMarried": "เพิ่งแต่งงาน!",
-    "countdown.thankYou":
-      "ขอบคุณที่มาร่วมงานในวันมหัศจรรย์ของเรา การเดินทางนิรันดร์ของเราได้เริ่มต้นขึ้นแล้ว!",
-
-    // Wedding Plan Section
-    "plan.title": "กำหนดการงานแต่งงาน",
-    "plan.description":
-      "ร่วมใช้เวลาในวันที่เต็มไปด้วยความรัก เสียงหัวเราะ และช่วงเวลาที่ไม่มีวันลืม นี่คือสิ่งที่เราเตรียมไว้สำหรับการเฉลิมฉลองพิเศษของเรา",
-    "plan.guestArrival": "แขกมาถึง & ต้อนรับ",
-    "plan.guestArrivalDesc":
-      "ลงทะเบียนและเครื่องดื่มต้อนรับ ขณะที่แขกมาถึงและพบปะสังสรรค์",
-    "plan.buddha": "พิธีสงฆ์",
-    "plan.buddhaDesc": "พิธีสงฆ์เพื่อความเป็นสิริมงคลในวันแต่งงาน",
-    "plan.prePhotosDesc":
-      "ถ่ายภาพครอบครัวและเพื่อนเจ้าสาวเจ้าบ่าวก่อนพิธีเริ่มต้น",
-    "plan.ceremony": "แห่ขันหมาก และพิธีแต่งงาน",
-    "plan.ceremonyDesc":
-      "ช่วงเวลาศักดิ์สิทธิ์ที่ไก่ & โดนัท แลกเปลี่ยนคำสาบานและแหวน",
-    "plan.blessings": "รดน้ำสังข์ & รับพรจากญาติผู้ใหญ่",
-    "plan.blessingsDesc":
-      "รับพรจากญาติผู้ใหญ่และผู้มีเกียรติ เพื่อความเป็นสิริมงคล",
-    "plan.congratulations": "แสดงความยินดี & ถ่ายภาพ",
-    "plan.congratulationsDesc": "รับความยินดีและเก็บช่วงเวลาล้ำค่ากับคนที่รัก",
-    "plan.lunch": "งานเลี้ยงอาหารกลางวัน",
-    "plan.lunchDesc": "อาหารคอร์สแสนอร่อยพร้อมคำปราศรัยจากครอบครัวและเพื่อนฝูง",
-
-    // Important Notes
-    "plan.importantNotes": "ข้อปฏิบัติสำคัญ",
-    "plan.dressCode": "การแต่งกาย",
-    "plan.dressCodeDesc":
-      "แนะนำการแต่งกายให้ปังปุริเย่ แต่อย่าลืมแต่งกายด้วยสีใกล้เคียงกับธีมของงานด้วยน้าา สีมีดังนี้:",
-    "plan.transportation": "การเดินทาง",
-    "plan.transportationDesc": "มีที่จอดรถที่สถานที่จัดงาน",
+    // Together (count-up)
+    "together.title": "เราแต่งงานกันมาแล้ว",
+    "together.description":
+      "ทุกวินาทีนับตั้งแต่วันที่เราตกลงใช้ชีวิตร่วมกัน และยังนับต่อไปเรื่อยๆ",
+    "together.years": "ปี",
+    "together.months": "เดือน",
+    "together.days": "วัน",
+    "together.daysUnit": "วัน",
+    "together.totalDaysLabel": "ใช้ชีวิตคู่มาแล้ว",
+    "together.nextAnniversary": "อีกกี่วันจะครบรอบ {n} ปี",
+    "together.happyAnniversary": "สุขสันต์วันครบรอบแต่งงาน {n} ปี!",
+    "together.since": "นับตั้งแต่ 19 พฤศจิกายน 2568 เวลา 06:30 น.",
 
     // Our Story Section
     "story.title": "เรื่องราวความรักของเรา",
@@ -298,81 +211,74 @@ const translations = {
       "หลังจากที่เราคบกันมาได้ 9 ปี เราสองคนปรับตัวเข้าหากันและคอยปรับปรุงดูแลความสัมพันธ์มาโดยตลอด จนในที่สุดก็ถึงวันที่ผมขอเธอแต่งงานที่บ้านของเธอ มีการเซอร์ไพรส์เล็กๆ น้อยๆ ตามสไตล์ introvert แบบเรา และเธอก็ตอบตกลงด้วยความสุขใจ",
     "story.andNow": "และตอนนี้...",
     "story.nextChapter":
-      "เราพร้อมที่จะเริ่มต้นบทใหม่ของเรื่องราวร่วมกัน เราแทบรอไม่ไหวที่จะเฉลิมฉลองวันพิเศษนี้กับครอบครัวและเพื่อนที่รัก และสร้างความทรงจำที่จะคงอยู่ตลอดชีวิต",
+      "วันที่ 19 พฤศจิกายน 2568 เราได้แต่งงานกันต่อหน้าครอบครัวและเพื่อนที่รัก และนี่คือจุดเริ่มต้นของบทใหม่ในเรื่องราวของเรา",
     "story.forever": "เสมอ & ตลอดไป",
 
-    // invitation Card Section
+    // Wedding day recap
+    "recap.title": "ย้อนวันแต่งงาน",
+    "recap.description":
+      "ย้อนดูเช้าวันที่เรากลายเป็นครอบครัวเดียวกัน ทีละช่วงเวลา",
+    "recap.date": "19 พฤศจิกายน 2568",
+    "recap.timeSuffix": "น.",
+    "recap.viewPhotos": "ดูรูปช่วงนี้",
+    "recap.arrival": "แขกมาถึง",
+    "recap.arrivalDesc": "ครอบครัวและเพื่อนๆ มาพร้อมกันตั้งแต่เช้าตรู่",
+    "recap.monks": "พิธีสงฆ์",
+    "recap.monksDesc": "พระสงฆ์เจริญพระพุทธมนต์ เพื่อความเป็นสิริมงคลของชีวิตคู่",
+    "recap.ceremony": "แห่ขันหมาก และพิธีแต่งงาน",
+    "recap.ceremonyDesc":
+      "ขบวนขันหมาก การสวมแหวน และช่วงเวลาที่ไก่ & โดนัท ได้เป็นสามีภรรยากัน",
+    "recap.waterBlessing": "รดน้ำสังข์",
+    "recap.waterBlessingDesc":
+      "ญาติผู้ใหญ่รดน้ำสังข์และให้พรให้เราใช้ชีวิตคู่อย่างมีความสุข",
+    "recap.lunch": "งานเลี้ยงอาหารกลางวัน",
+    "recap.lunchDesc": "อาหารอร่อย เสียงหัวเราะ และรูปถ่ายกับทุกคนที่เรารัก",
+
+    // Invitation keepsake
     "invitation.title": "การ์ดเชิญงานแต่งงาน",
     "invitation.description":
-      "เรารู้สึกเป็นเกียรติอย่างยิ่งที่ได้เชิญคุณมาร่วมงานเลี้ยงเฉลิมฉลองวันพิเศษในชีวิตของเรา กรุณาดูรายละเอียดการ์ดเชิญด้านล่างนี้",
-    "invitation.saveDate": "จดวันที่ไว้",
-    "invitation.saveDateDesc":
-      "เราตั้งตารอที่จะได้เฉลิมฉลองกับคุณในวันพิเศษนี้",
-    "invitation.date": "วันพุธ ที่ 19 พฤศจิกายน 2568",
-    "invitation.time": "06:30 น.",
+      "การ์ดใบนี้พาทุกคนมาพบกันในวันสำคัญ เราเก็บไว้ตรงนี้เป็นความทรงจำ",
 
-    // wedding location Section
-    "location.title": "สถานที่จัดงานแต่งงาน",
-    "location.description": "สถานที่จัดงานแต่งงานของเราคือ...",
-    "location.venue": "สถานที่",
-    "location.name": "ศาลาประชาคมอำเภอหนองฉาง",
-    "location.time": "06:30 น.",
-    "location.address":
-      "หมู่ 5, อาคารที่ว่าการอำเภอหนองฉาง, ตำบลหนองฉาง อำเภอหนองฉาง จังหวัดอุทัยธานี, 61110",
-    "location.additionalInfo": "การเดินทาง & ที่จอดรถ",
-    "location.parking": "ที่จอดรถ",
-    "location.parkingDesc": "มีที่จอดรถเพียงพอที่ศาลาประชาคมอำเภอหนองฉาง",
-    "location.transport": "รถประจำทาง",
-    "location.transportDesc":
-      "มีรถประจำทางผ่านอำเภอหนองฉาง สามารถนั่งรถสองแถวสีแดงจากบขส. อุทัยธานี มาลงที่อำเภอหนองฉางได้",
-    "location.mapTitle": "ค้นหาเราที่นี่",
-    "location.mapDescription": "สำรวจตำแหน่งสถานที่งานบนแผนที่",
-    "location.openInMaps": "เปิดในแผนที่",
-    "location.getDirections": "เส้นทาง",
-    "location.addToCalendar": "เพิ่มในปฏิทิน",
-
-    // Gallery Section
-    "gallery.title": "การเดินทางร่วมกันของเรา",
-    "gallery.description":
-      "เหลียวมองการเดินทางอันสวยงามร่วมกันของเรา ในช่วงเวลาเหล่านี้จับภาพแก่นแท้ของความรักและความตื่นเต้นสำหรับอนาคตของเรา",
+    // Gallery
+    "gallery.title": "ภาพความทรงจำ",
+    "gallery.description": "ภาพจากวันแต่งงาน และภาพพรีเวดดิ้งก่อนถึงวันสำคัญ",
+    "gallery.preWedding": "พรีเวดดิ้ง",
     "gallery.carousel": "สไลด์โชว์",
     "gallery.grid": "ตาราง",
+    "gallery.loadMore": "ดูเพิ่ม",
+    "gallery.original": "ไฟล์ต้นฉบับ",
     "gallery.capturedMemories": "ความทรงจำที่เก็บไว้",
     "gallery.memoriesDesc":
-      "ภาพแต่ละภาพเล่าเรื่องราวความรัก เสียงหัวเราะ และความฝันของเราสำหรับอนาคต เราแทบรอไม่ไหวที่จะสร้างความทรงจำใหม่กับทุกคนในวันพิเศษของเรา",
-    "gallery.viewFull": "ดูแกลเลอรี่ทั้งหมด",
-    "gallery.download": "ดาวน์โหลดภาพถ่าย",
+      "เจอตัวเองในรูปไหม? รูปทั้งหมดของวันงานอยู่ในอัลบั้ม ดาวน์โหลดเก็บไว้ได้เลย",
+    "gallery.viewFull": "ดูแบบตาราง",
+    "gallery.allPhotosDrive": "ดูรูปทั้งหมดใน Google Drive",
 
-    // Blessings Section
-    "blessings.title": "อวยพรเรา",
+    // Blessings
+    "blessings.title": "คำอวยพร",
     "blessings.description":
-      "ความรักและการสนับสนุนของคุณมีความหมายกับเรามาก เชิญมาร่วมแบ่งปันคำอวยพร ความปรารถนาดี และข้อความอบอุ่นขณะที่เราเริ่มต้นเส้นทางสวยงามนี้ร่วมกัน",
-    "blessings.sendTitle": "ส่งคำอวยพรของคุณ",
-    "blessings.name": "ชื่อของคุณ",
-    "blessings.namePlaceholder": "กรอกชื่อของคุณ",
-    "blessings.email": "อีเมล (ไม่บังคับ)",
-    "blessings.emailPlaceholder": "กรอกอีเมลของคุณ (ไม่บังคับ)",
-    "blessings.willAttend": "จะมาร่วมงานไหมคะ?",
-    "blessings.willAttendYes": "จะมาแน่นอน!",
-    "blessings.willAttendNo": "ไม่สามารถมาได้",
-    "blessings.message": "คำอวยพรของคุณ",
-    "blessings.messagePlaceholder":
-      "แบ่งปันความปรารถนาดี คำอวยพร หรือข้อความพิเศษสำหรับคู่บ่าวสาว...",
-    "blessings.send": "ส่งคำอวยพร 💕",
-    "blessings.thankYou": "ขอบคุณ!",
-    "blessings.thankYouDesc": "คำอวยพรของคุณมีความหมายกับเรามาก",
-    "blessings.received": "คำอวยพรอันสวยงามของคุณได้รับด้วยความรักแล้ว",
-    "blessings.showQRCode": "มอบของขวัญให้บ่าวสาว 💕",
-    "blessings.recent": "คำอวยพรล่าสุด",
-    "blessings.viewAll": "ดูคำอวยพรทั้งหมด",
-    "blessings.presence": "การมาร่วมงานของคุณคือของขวัญของเรา",
-    "blessings.presenceDesc":
-      "การที่คุณมาร่วมงานในวันพิเศษของเราคือของขวัญที่ดีที่สุดที่เราขอได้ ความรัก การสนับสนุน และคำอวยพรของคุณมีความหมายทุกอย่างกับเราขณะที่เรากำลังเริ่มต้นบทใหม่นี้ร่วมกัน",
+      "{n} ข้อความจากครอบครัวและเพื่อนๆ เราอ่านทุกข้อความด้วยความซาบซึ้ง",
+    "blessings.ofTheDay": "คำอวยพรประจำวัน",
+    "blessings.another": "สุ่มข้อความอื่น",
+    "blessings.search": "ค้นหาชื่อหรือข้อความ",
+    "blessings.noResults": "ไม่พบคำอวยพรที่ค้นหา",
+    "blessings.showMore": "ดูเพิ่ม",
 
-    // Common
-    "common.location": "สถานที่",
-    "common.duration": "ระยะเวลา",
-    "common.time": "เวลา",
+    // Time capsule
+    "capsule.title": "ไทม์แคปซูล",
+    "capsule.description":
+      "จดหมายที่เราเขียนถึงตัวเองในอนาคต แต่ละฉบับจะเปิดอ่านได้ในวันของมัน",
+    "capsule.opensOn": "เปิดได้วันที่",
+    "capsule.daysLeft": "อีก {n} วัน",
+    "capsule.tapToRead": "แตะเพื่ออ่าน 💌",
+    "capsule.refresh": "ถึงเวลาแล้ว! รีเฟรชหน้าเพื่ออ่าน",
+    "capsule.close": "ปิด",
+    "capsule.note": "จดหมายจะขึ้นมาให้อ่านเองเมื่อถึงวันเปิด",
+
+    // Thank you
+    "thanks.title": "ขอบคุณ",
+    "thanks.message":
+      "ขอบคุณทุกคนที่มาร่วมงาน ส่งคำอวยพร ช่วยงานเบื้องหลัง หรือส่งกำลังใจมาจากที่ไกล\nความรักของทุกคนทำให้วันของเราสวยงามเกินกว่าที่เคยฝันไว้ และเราจะเก็บความรู้สึกนี้ไว้ตลอดไป",
+    "thanks.signature": "ด้วยรัก ไก่ & โดนัท",
   },
 };
 

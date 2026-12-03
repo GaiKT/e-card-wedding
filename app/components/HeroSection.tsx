@@ -83,14 +83,14 @@ const HeroSection = () => {
             >
               <div className="inline-block bg-white/90 backdrop-blur-sm rounded-full px-4 py-1 sm:px-6 sm:py-2 mb-4 sm:mb-6 shadow-lg border border-rose-100">
                 <span className="font-inter text-sm font-semibold text-rose-600 tracking-widest uppercase">
-                  {t("hero.saveTheDate")}
+                  {t("hero.badge")}
                 </span>
               </div>
               <div className="flex max-md:flex-col justify-center items-center lg:justify-between">
                 <h1 className="font-playfair text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl font-bold text-gray-800 leading-tight text-center lg:text-left">
-                  {t("hero.weAreGetting")}
+                  {t("hero.titleLine1")}
                   <span className="block text-transparent bg-clip-text bg-gradient-to-r from-rose-500 via-pink-500 to-rose-600">
-                    {t("hero.married")}
+                    {t("hero.titleLine2")}
                   </span>
                 </h1>
               </div>
@@ -126,24 +126,6 @@ const HeroSection = () => {
                     </span>
                   </div>
                 </div>
-                <div className="flex items-center justify-center lg:justify-start space-x-2 mt-2">
-                  <svg
-                    className="w-5 h-5 text-rose-500"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
-                    />
-                  </svg>
-                  <span className="font-inter text-gray-600">
-                    {t("hero.time")}
-                  </span>
-                </div>
               </div>
 
               <p className="font-inter text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed px-2 sm:px-4 md:px-0">
@@ -156,7 +138,7 @@ const HeroSection = () => {
                   whileTap={{ scale: 0.95 }}
                   onClick={() => {
                     const element = document.querySelector(
-                      "#invitation"
+                      "#gallery"
                     ) as HTMLElement;
                     if (element) {
                       const headerHeight = 80;
@@ -169,7 +151,7 @@ const HeroSection = () => {
                   }}
                   className="bg-gradient-to-r from-rose-500 to-pink-500 text-white px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 rounded-full font-inter font-semibold text-sm sm:text-base md:text-lg shadow-xl hover:shadow-2xl transition-all duration-300"
                 >
-                  {t("hero.viewInvitation")}
+                  {t("hero.viewPhotos")}
                 </motion.button>
                 <motion.button
                   whileHover={{ scale: 1.05, y: -2 }}
@@ -189,7 +171,7 @@ const HeroSection = () => {
                   }}
                   className="border-2 border-rose-300 text-rose-600 bg-white/80 backdrop-blur-sm px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 rounded-full font-inter font-semibold text-sm sm:text-base md:text-lg hover:bg-rose-50 transition-all duration-300"
                 >
-                  {t("hero.rsvp")}
+                  {t("hero.readBlessings")}
                 </motion.button>
               </motion.div>
             </motion.div>

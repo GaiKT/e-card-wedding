@@ -12,11 +12,12 @@ const Navigation = () => {
 
   const navItems = [
     { name: t("nav.home"), href: "#hero" },
+    { name: t("nav.together"), href: "#together" },
     { name: t("nav.story"), href: "#story" },
-    { name: t("nav.invitation"), href: "#invitation" },
-    { name: t("nav.location"), href: "#location" },
+    { name: t("nav.recap"), href: "#recap" },
     { name: t("nav.gallery"), href: "#gallery" },
     { name: t("nav.blessings"), href: "#blessings" },
+    { name: t("nav.capsule"), href: "#capsule" },
   ];
 
   useEffect(() => {
